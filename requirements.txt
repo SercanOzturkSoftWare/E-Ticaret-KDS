@@ -1,0 +1,4 @@
+customtkinter
+pyodbc
+numpy
+matplotlib
